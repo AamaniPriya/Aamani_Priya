@@ -59,6 +59,7 @@
 | [0166-fraction-to-recurring-decimal](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0166-fraction-to-recurring-decimal) |
 | [0856-score-of-parentheses](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1021-remove-outermost-parentheses) |
+| [1202-smallest-string-with-swaps](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1202-smallest-string-with-swaps) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1927-sum-game](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1927-sum-game) |
@@ -156,6 +157,7 @@
 | [0496-next-greater-element-i](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0496-next-greater-element-i) |
 | [0912-sort-an-array](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0912-sort-an-array) |
 | [1140-stone-game-ii](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1140-stone-game-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1267-count-servers-that-communicate) |
 | [1357-apply-discount-every-n-orders](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1357-apply-discount-every-n-orders) |
@@ -233,6 +235,7 @@
 | [0202-happy-number](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0217-contains-duplicate) |
 | [0496-next-greater-element-i](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0496-next-greater-element-i) |
+| [1202-smallest-string-with-swaps](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1357-apply-discount-every-n-orders) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2747-count-zero-request-servers](https://github.com/AamaniPriya/Aamani_Priya/tree/master/2747-count-zero-request-servers) |
@@ -250,6 +253,7 @@
 | [0088-merge-sorted-array](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0217-contains-duplicate) |
 | [0912-sort-an-array](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0912-sort-an-array) |
+| [1202-smallest-string-with-swaps](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AamaniPriya/Aamani_Priya/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AamaniPriya/Aamani_Priya/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -449,6 +453,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0144-binary-tree-preorder-traversal) |
 | [0226-invert-binary-tree](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0226-invert-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
@@ -457,6 +462,7 @@
 | [0100-same-tree](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/AamaniPriya/Aamani_Priya/tree/master/0226-invert-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1267-count-servers-that-communicate) |
 ## Binary Tree
@@ -481,6 +487,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/AamaniPriya/Aamani_Priya/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
